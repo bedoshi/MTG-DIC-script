@@ -10,3 +10,8 @@ Wisdom-guild様でダウンロードできる辞書データを次の形に変�
 この場合は次の2つを辞書データとして作成する。
 - 太陽の指輪
 - Sol Ring
+
+## Usage
+
+変換元ファイルをパラメータで渡してください。
+`python create_dic.py your_file_name.txt`
